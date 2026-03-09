@@ -1,0 +1,53 @@
+    1  user
+    2  user.name
+    3  add user.name
+    4  git config --global user.name "Dana"
+    5  git config --global user.email "danamuzika02@gmail.com"
+    6  git config --global --list
+    7  help
+    8  q
+    9  dir
+   10  clear
+   11  ls
+   12  git clone https://github.com/danamuzika02-creator/HW_10.git
+   13  git clone https://github.com/danamuzika02-creator/HW_10.git
+   14  cd repository-HW_10
+   15  [200~cd repository-HW_10
+   16  cd repozitory-HW_10
+   17  cd HW_10
+   18  ls
+   19  touch text_ignore.txt
+   20  nano .gitignore 
+   21  git status
+   22  nano .gitignore
+   23  git status
+   24  git add .
+   25  git status
+   26  git commit -m "Додано text_ignore.txt у .gitignore"
+   27  touch main_test.txt
+   28  touch main_test.txt
+   29  ls
+   30  git add
+   31  git add .
+   32  git status
+   33  git commit -m "Add main_test.txt"
+   34  git branch develop
+   35  git checkout develop
+   36  git branch
+   37  touch develop_test.txt
+   38  ls
+   39  git status
+   40  git add
+   41  git add .
+   42  git commit -m "Add develop_test.txt"
+   43  git status
+   44  echo "just a small change" >> develop_test.txt
+   45  cat develop_test.txt
+   46  git status
+   47  git add .
+   48  git commit -m "Update develop_test.txt"
+   49  git checkout main
+   50  git branch
+   51  git merge develop
+   52  git log --oneline --graph --all
+   53  history > command_list.csv
